@@ -1,0 +1,213 @@
+﻿body {
+
+}
+
+.first {
+    height:446px;
+}
+
+.bg_image {
+    height:446px;
+    width: 100%;
+}
+
+.text1{
+    position: absolute; 
+    top: 20%; 
+    left: 25%;
+    transform: translate(-50%, -50%); 
+    font-size: 2rem;
+    color: white; /* Text color */
+    background-color: transparent; /* Optional: Semi-transparent background for readability */
+    padding: 10px 20px; /* Padding around the text */
+    border-radius: 5px; /* Optional: Rounded corners */
+    text-align: center; /* Center align the text */
+    z-index: 1; /* Ensures it appears above the image */
+}
+.text2 {
+    position: absolute;
+    top: 30%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    color: white; /* Text color */
+    background-color: transparent; /* Optional: Semi-transparent background for readability */
+    padding: 10px 20px; /* Padding around the text */
+    border-radius: 5px; /* Optional: Rounded corners */
+    text-align: center; /* Center align the text */
+    z-index: 1; /* Ensures it appears above the image */
+    color: #f6e16d;
+}
+.text3 {
+    position: absolute;
+    top: 40%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    color: white; /* Text color */
+    background-color: transparent; /* Optional: Semi-transparent background for readability */
+    padding: 10px 20px; /* Padding around the text */
+    border-radius: 5px; /* Optional: Rounded corners */
+    text-align: center; /* Center align the text */
+    z-index: 1; /* Ensures it appears above the image */
+    color: #f6e16d;
+}
+.text4 {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 2.3rem;
+    color: white; /* Text color */
+    background-color: transparent; /* Optional: Semi-transparent background for readability */
+    padding: 10px 20px; /* Padding around the text */
+    border-radius: 5px; /* Optional: Rounded corners */
+    text-align: center; /* Center align the text */
+    z-index: 1; /* Ensures it appears above the image */
+}
+.text5 {
+    position: absolute;
+    top: 60%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 2.3rem;
+    color: #f6e16d; /* Text color */
+    background-color: indianred;/* Optional: Semi-transparent background for readability */
+    padding: 10px 20px; /* Padding around the text */
+    border-radius: 5px; /* Optional: Rounded corners */
+    text-align: center; /* Center align the text */
+    z-index: 1; /* Ensures it appears above the image */
+    border: none;
+    height: 60px;
+    width: 250px;
+    border-radius: 30px;
+}
+.second {
+    height: 69px;
+    display: flex; /* Use flexbox to help with centering */
+    justify-content: center; /* Centers text horizontally */
+    align-items: center; /* Centers text vertically */
+    background-color: #FFF5EE;
+}
+
+.text6 {
+    font-weight: bold; /* Makes the text bold */
+    text-align: center; /* Centers the text horizontally */
+    font-size:3rem;
+}
+.third{
+    height:650px;
+    background-color:burlywood;
+}
+.service1{
+    margin-top:5%;
+    margin-left:10%;
+    height:200px;
+    width:200px;
+}
+.service2 {
+    margin-top: 5%;
+    margin-left: 15%;
+    height: 200px;
+    width: 200px;
+}
+.service3 {
+    margin-top: 5%;
+    margin-left: 25%;
+    height: 80px;
+    width: 300px;
+}
+.service4 {
+    margin-top: 8%;
+    margin-left: 10%;
+    height: 200px;
+    width: 200px;
+}
+
+.service5{
+    margin-top: 5%;
+    margin-left: 15%;
+    height: 200px;
+    width: 200px;
+}
+
+.service6 {
+    margin-top: 5%; /* Add a top margin to align it consistently */
+    margin-left: 15%;
+    height: 200px;
+    width: 200px;
+}
+.service_text1 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 148%; /* Adjust vertical position */
+    left: 18%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 10px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+.service_text2 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 148%; /* Adjust vertical position */
+    left: 49%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 10px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+.service_text3 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 148%; /* Adjust vertical position */
+    left: 80%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 10px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+.service_text4 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 201%; /* Adjust vertical position */
+    left: 18.5%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 10px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+.service_text5 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 201%; /* Adjust vertical position */
+    left: 49%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 10px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+.service_text6 {
+    position: absolute; /* Position text relative to the parent container */
+    top: 201%; /* Adjust vertical position */
+    left: 79.85%; /* Adjust horizontal position */
+    transform: translate(-50%, -50%); /* Center the text */
+    color: black; /* Text color for contrast */
+    font-size: 30px; /* Adjust font size as needed */
+    z-index: 70; /* Ensures text appears on top of the image */
+    background: burlywood; /* Optional: Semi-transparent background for readability */
+    padding: 5px; /* Optional: Add some padding around the text */
+    border-radius: 5px; /* Optional: Round the corners */
+}
+
+

@@ -1,0 +1,21 @@
+﻿body {
+}
+.footer {
+    height: 50px;
+    background-color: #230d2e;
+    color: white;
+    font-size: 0.7rem;
+}
+
+.btt {
+    color: black;
+    height: 20px;
+    position: absolute;
+    margin-top: 490px;
+    margin-left: 50%;
+}
+
+.btt:hover {
+    box-shadow: 2px 2px 10px rgb(105,40,137,10);
+    transition-duration: 0.3s;
+}
